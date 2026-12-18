@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/desk-spec-rego-20261218/Joppy26/desk-spec-rego-20261218/rank.svg)
 ![reward](https://make.fun/badge/desk-spec-rego-20261218/Joppy26/desk-spec-rego-20261218/reward.svg)
 
-Entry for the make.fun desk round at https://make.fun/bounty/desk-spec-rego-20261218
+Entry for the [make.fun desk round](https://make.fun/bounty/desk-spec-rego-20261218).
 
 ## What this entry is
 
